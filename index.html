@@ -1,154 +1,235 @@
-<!DOCTYPE HTML>
-<!--
-	Highlights by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Portfolio</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/style.css" />
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  
+  <!-- Tipografías de Google Fonts: Syne/Inter (Editorial), Playfair Display/Lora (Clásica) y JetBrains Mono (Técnica) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Playfair+Display:wght@700;800&family=Space+Grotesk:wght@600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-		<!-- Header -->
-			<section id="header">
-				<header class="major">
-					<h1>Lucas Nahuel<br>Ramirez</h1>
-					<p>Diseñador multimedia polifacético y con multitud de intereses en varias disciplinas.</p>
-				</header>
-			</section>
+  <!-- FONDO CINÉTICO -->
+  <div class="kinetic-backdrop" id="kineticBackdrop" aria-hidden="true"></div>
 
-		<!-- Secciones -->
-			<section id="one" class="main special">
-				<div class="container">
-					<div class="content">
-						<header class="major">
-							<h2>LO QUE HAGO</h2>
-						</header>
-						<p>En mi corta experiencia, he adquirido habilidades en distintas disciplinas complementrias. En todas, comparto el mismo estilo directo y minimalista.<br>
-							Entre estas podemos encontrar:</p>
-						<ul class="icons-grid">
-							<li>
-								<a href="#two"><span class="icon solid major fa-code"></span></a>
-								<h3>UI</h3>
-							</li>
-							<li>
-								<a href="#three"><span class="icon solid major fa-pencil-alt"></span></a>
-								<h3>Gráfico</h3>
-							</li>
-							<li>
-								<a href="#four"><span class="icon solid major fa-brain"></span></a>
-								<h3>Diseño</h3>
-							</li>
-							<li>
-								<a href="#five"><span class="icon solid major fa-camera-retro"></span></a>
-								<h3>Audiovisual</h3>
-							</li>
-						</ul>
-					</div>
-				</div>
-			</section>
+  <!-- ESCENARIO CENTRAL -->
+  <main class="stage">
+    <article class="profile-card" aria-label="Tarjeta de presentación de Nahuel Ramirez">
+      
+      <!-- Cabecera editorial con rol e iconos de contacto -->
+      <header class="card-header">
+        <span class="role-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          DISEÑADOR MULTIMEDIA
+        </span>
 
-			<section id="two" class="main special">
-				<div class="container">
-					<div class="content">
-						<header class="major">
-							<h2>Interfaces</h2>
-						</header>
-						<p>A través de cursos de UI en Figma y prácticas de Producción Web he sido capaz de replicar el front de páginas como Spotify Web y su contraparte móbil.</p>
-						<div class="box alt">
-								<div class="row gtr-uniform gtr-50">
-									<div class="col-12"><span class="image fit"><img src="images/catalogue/04.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/catalogue/05.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/catalogue/07.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/catalogue/06.jpg" alt="" /></span></div>
-						</div>
-					</div>
-					<a href="#three" class="goto-next scrolly">Next</a>
-				</div>
-			</section>
+        <nav class="social-links" aria-label="Contacto y redes profesionales">
+          <a href="CV - Ramirez Lucas Nahuel.pdf" class="social-btn" aria-label="Ver Curriculum" title="CV">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
 
-			<section id="three" class="main special">
-				<div class="container">
-					<div class="content">
-						<header class="major">
-							<h2>Gráfico</h2>
-						</header>
-						<p>Me gusta trabajar con arte vectorial, baso mi estilo principalmente en las formas y los colores planos.</p>
-						<div class="col-4"><span class="image fit"><img src="images/catalogue/02.jpg" alt="" /></span></div>
-						<div class="col-4"><span class="image fit"><img src="images/catalogue/03.jpg" alt="" /></span></div>
-						<div class="col-4"><span class="image fit"><img src="images/catalogue/01.jpg" alt="" /></span></div>
-					</div>
-					<a href="#four" class="goto-next scrolly">Next</a>
-				</div>
-			</section>
+          <a href="https://www.linkedin.com/in/lnr0" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Perfil de LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
 
-			<section id="four" class="main special">
-				<div class="container">
-					<div class="content">
-						<header class="major">
-							<h2>Diseño</h2>
-						</header>
-						<p>Comprendo los principios de la disciplina comunicativa, de identidad de marca y de usabilidad a nivel teórico asi como su aplicación práctica.</p>
-					</div>
-					<div class="box alt">
-								<div class="row gtr-uniform gtr-50">
-									<div class="col-12"><span class="image fit"><img src="images/catalogue/12.jpg" alt="" /></span></div>
-									<div class="col-12"><span class="image fit"><img src="images/catalogue/13.jpg" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/catalogue/08.png" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/catalogue/09.png" alt="" /></span></div>
-									<div class="col-4"><span class="image fit"><img src="images/catalogue/10.png" alt="" /></span></div>
-						</div>
-					<a href="#five" class="goto-next scrolly">Next</a>
-				</div>
-			</section>
+          <a href="https://www.behance.net/nr159" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Portafolio en Behance" title="Behance">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M9.06 11.41c.86-.42 1.38-1.15 1.38-2.18 0-1.95-1.46-2.93-3.68-2.93H1.5v11.4h5.45c2.45 0 4.02-1.18 4.02-3.36 0-1.45-.72-2.51-1.91-2.93zM4.02 8.27h2.36c1.02 0 1.66.44 1.66 1.31 0 .88-.64 1.33-1.66 1.33H4.02V8.27zm2.57 7.45H4.02v-2.92h2.63c1.16 0 1.84.51 1.84 1.47 0 .99-.72 1.45-1.9 1.45zM19.86 7.48h-4.74V6.19h4.74v1.29zm-2.31 1.66c-2.61 0-4.35 1.86-4.35 4.46 0 2.71 1.68 4.4 4.41 4.4 1.94 0 3.36-.92 3.94-2.56h-2.15c-.29.59-.86.91-1.71.91-1.26 0-2.05-.76-2.14-2.06h6.16c.05-.26.07-.56.07-.86 0-2.54-1.62-4.29-4.23-4.29zm-1.96 3.56c.14-1.11.86-1.83 1.95-1.83 1.11 0 1.81.71 1.91 1.83h-3.86z"/>
+            </svg>
+          </a>
+        </nav>
+      </header>
 
-			<section id="five" class="main special">
-				<div class="container">
-					<div class="content">
-						<header class="major">
-							<h2>Audiovisual</h2>
-						</header>
-						<p>Edito buscando la agilidad, con varios cortes y movimientos de cámara en sincronía con el sonido y los elementos visuales.</p>
-						<iframe width=65% height="80%" src="https://www.youtube.com/embed/XpaMY2rC5F8?si=kdGAz0po0E1jVOXa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-					</div>
-					<a href="#footer" class="goto-next scrolly">Next</a>
-				</div>
-			</section>
+      <!-- Identidad compacta y contador de sección -->
+      <div class="identity-compact">
+        <h1 class="author-name">Nahuel Ramirez</h1>
+        <span class="slide-counter" id="slideCounter" aria-live="polite">01 / 05</span>
+      </div>
 
-		<!-- Footer -->
-			<section id="footer">
-				<div class="container">
-					<header class="major">
-						<h2>Contacto</h2>
-					</header>
-					<p>Cualquier comentario se puede transmitir a nahuelramirez8@gmail.com o a +54 9 2613821302<br>
-						O, alternativamente, a una de mis redes de trabajo.</p>
-					<ul class="actions fit">
-								<li><a href="resources/CV Diseño .pdf" class="button primary fit" download="CV Diseño">Descargar CV</a></li>
-					</ul>
-				</div>
-				<footer>
-					<ul class="icons">
-						<li class="icon brands fa-github"><a href="https://github.com/NRWebCode"><span class="label"></span> GitHub</a></li>
-						<li class="icon brands fa-linkedin"><a href="https://www.linkedin.com/in/lnr08"><span class="label"> LinkedIn</span></a></li>
-						<li class="icon brands fa-behance-square"><a href="https://www.behance.net/nr159"><span class="label"> Behance</span></a></li>
-						<li class="icon brands fa-youtube"><a href="https://www.youtube.com/@nucas_lahuel"><span class="label"> Youtube</span></a></li>
-					</ul>
-				</footer>
-			</section>
+      <!-- Carrusel de 5 secciones -->
+      <section class="carousel-wrapper" id="carouselWrapper" aria-roledescription="carrusel" aria-label="Proyectos y manifiesto de Nahuel Ramirez">
+        <div class="carousel-track" id="carouselTrack">
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+          <!-- SECCIÓN 1: DISEÑO WEB + CONTROLES + EXPLORAR (SIN INICIO) -->
+          <article class="carousel-slide" aria-label="Sección 1 de 5" id="one">
+            <div class="text-only-panel">
+              <span class="slide-tag">01 — DISEÑO WEB</span>
+              <p class="manifesto-quote">
+                “Polifacético, de amplios y variados intereses; son varias las disciplinas que he probado, en todas intentando plasmar una narrativa.”
+              </p>
+              <p class="manifesto-body">
+                Mis diseños buscan una elegancia limpia así como el uso de elementos diegéticos, a veces ambas juntas. Cada proyecto es una oportunidad para articular forma, función y emoción en un mismo sistema coherente.
+              </p>
 
-	</body>
+              <!-- Fila centrada por encima del botón Explorar: Fuente y Color -->
+              <div class="style-controls-row">
+                <button type="button" class="interactive-pill-btn" id="toggleFontBtn" aria-label="Cambiar tipografía de la página" title="Alternar sistema tipográfico">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="4 7 4 4 20 4 20 7"></polyline>
+                    <line x1="9" y1="20" x2="15" y2="20"></line>
+                    <line x1="12" y1="4" x2="12" y2="20"></line>
+                  </svg>
+                  <span id="fontLabel">Tipografía</span>
+                </button>
+
+                <button type="button" class="interactive-pill-btn" id="toggleColorBtn" aria-label="Cambiar paleta de color de la página" title="Alternar esquema cromático">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"></path>
+                  </svg>
+                  <span id="colorLabel">Color</span>
+                </button>
+              </div>
+
+              <!-- Botón Explorar con 4 satélites -->
+              <div class="orbital-dock" id="orbitalDock">
+                <button 
+                  type="button" 
+                  class="core-trigger" 
+                  id="coreTrigger" 
+                  aria-expanded="false" 
+                  aria-controls="satelliteOrbit"
+                >
+                  <span>Explorar</span>
+                  <span class="core-icon" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="12" y1="5" x2="12" y2="19"></line>
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                  </span>
+                </button>
+
+                <nav class="satellite-orbit" id="satelliteOrbit" aria-label="Disciplinas y proyectos">
+                  <div class="satellite-node sat-1">
+                    <a href="#two" class="satellite-link" data-slide="1">UX/UI</a>
+                  </div>
+                  <div class="satellite-node sat-2">
+                    <a href="#three" class="satellite-link" data-slide="2">ILUSTRACIÓN</a>
+                  </div>
+                  <div class="satellite-node sat-3">
+                    <a href="#four" class="satellite-link" data-slide="3">MARCA</a>
+                  </div>
+                  <div class="satellite-node sat-4">
+                    <a href="#five" class="satellite-link" data-slide="4">AUDIOVISUAL</a>
+                  </div>
+                </nav>
+              </div>
+            </div>
+          </article>
+
+          <!-- SECCIÓN 2: UX/UI (Interface.jpg) -->
+          <article class="carousel-slide" aria-label="Sección 2 de 5" id="two">
+            <div class="media-frame">
+              <img 
+                src="Interface.jpg" 
+                alt="Réplica de interfaz de plataforma musical estilo Spotify Web"
+                onerror="this.src='https://placehold.co/960x540/141414/f7f7f5?text=02+%E2%80%A2+SISTEMA+UI%2FUX'"
+              >
+            </div>
+            <div class="slide-meta">
+              <span class="slide-tag">02 — DISEÑO DE INTERFACES</span>
+              <h2 class="slide-title">UX/UI</h2>
+              <p class="slide-desc">A través de cursos de UI en Figma y prácticas de Producción Web he sido capaz de replicar el front de páginas como Spotify Web y su contraparte móbil.</p>
+            </div>
+          </article>
+
+          <!-- SECCIÓN 3: ILUSTRACIÓN (Ilustaracion.jpg) -->
+          <article class="carousel-slide" aria-label="Sección 3 de 5" id="three">
+            <div class="media-frame">
+              <img 
+                src="Ilustaracion.png" 
+                alt="Ilustraciones vectoriales de Phantom of the Paradise y Un Monstre à Paris"
+                onerror="this.src='https://placehold.co/960x540/141414/f7f7f5?text=03+%E2%80%A2+ILUSTRACI%C3%93N'"
+              >
+            </div>
+            <div class="slide-meta">
+              <span class="slide-tag">03 — DIRECCIÓN DE ARTE Y DIBUJO DIGITAL</span>
+              <h2 class="slide-title">Ilustración</h2>
+              <p class="slide-desc">Me gusta trabajar con arte vectorial, baso mi estilo principalmente en las formas y los colores planos.</p>
+            </div>
+          </article>
+
+          <!-- SECCIÓN 4: IDENTIDAD VISUAL (Marca.png) -->
+          <article class="carousel-slide" aria-label="Sección 4 de 5" id="four">
+            <div class="media-frame">
+              <img 
+                src="Marca.png" 
+                alt="Guía de usos correctos e incorrectos de marca Curandero Producciones"
+                onerror="this.src='https://placehold.co/960x540/141414/f7f7f5?text=04+%E2%80%A2+IDENTIDAD+VISUAL'"
+              >
+            </div>
+            <div class="slide-meta">
+              <span class="slide-tag">04 — DISEÑO DE MARCA</span>
+              <h2 class="slide-title">Identidad Visual</h2>
+              <p class="slide-desc">Comprendo los principios de la disciplina comunicativa, de identidad de marca y de usabilidad a nivel teórico asi como su aplicación práctica.</p>
+            </div>
+          </article>
+
+          <!-- SECCIÓN 5: VIDEO DE YOUTUBE -->
+          <article class="carousel-slide" aria-label="Sección 5 de 5" id="five">
+            <div class="media-frame">
+              <iframe 
+                id="youtubePlayer"
+                width="560" 
+                height="315" 
+                src="https://www.youtube.com/embed/XpaMY2rC5F8?si=0cWdx8yV_hEiS2Wq&enablejsapi=1" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="slide-meta">
+              <span class="slide-tag">05 — RITMO, SONIDO Y MOVIMIENTO</span>
+              <h2 class="slide-title">Audiovisual y Montaje</h2>
+              <p class="slide-desc">Edito buscando la agilidad, con varios cortes y movimientos de cámara en sincronía con el sonido y los elementos visuales.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Barra de navegación inferior: puntos indicadores y flechas -->
+      <footer class="carousel-controls">
+        <div class="carousel-dots" role="tablist" aria-label="Seleccionar sección del portafolio">
+          <button type="button" class="dot-btn" role="tab" aria-selected="true" aria-label="Ir a sección 1: Diseño Web" data-index="0"></button>
+          <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Ir a sección 2: UX/UI" data-index="1"></button>
+          <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Ir a sección 3: Ilustración" data-index="2"></button>
+          <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Ir a sección 4: Identidad Visual" data-index="3"></button>
+          <button type="button" class="dot-btn" role="tab" aria-selected="false" aria-label="Ir a sección 5: Audiovisual" data-index="4"></button>
+        </div>
+
+        <div class="carousel-arrows">
+          <button type="button" class="nav-arrow" id="prevSlide" aria-label="Sección anterior">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="nav-arrow" id="nextSlide" aria-label="Sección siguiente">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </footer>
+
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
